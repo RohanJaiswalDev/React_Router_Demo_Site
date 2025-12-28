@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html,
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.custom-container {
+  max-width: 1260px;
+  margin: 0 auto;
+}
